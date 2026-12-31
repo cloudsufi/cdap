@@ -154,7 +154,7 @@
     <snappy.version>1.1.1.7</snappy.version>
     <spark3.artifacts.dir>spark3_2.12</spark3.artifacts.dir>
     <spark3.version>3.3.2</spark3.version>
-    <sshd.version>1.7.0</sshd.version>
+    <sshd.version>2.19.0</sshd.version>
     <tephra.version>0.15.0-incubating</tephra.version>
     <tez.version>0.8.4</tez.version>
     <thrift.version>0.9.3</thrift.version>
